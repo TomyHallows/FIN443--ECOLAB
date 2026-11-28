@@ -1,5 +1,7 @@
 # E2 — EcoLab: propuesta para inscripción
 
+**Actualización 25-11-2026:** este documento conserva la propuesta histórica. El profesor aprobó avanzar según el correo compartido por Joaquín, con el ajuste de bibliografía. El análisis ya está implementado; el estado actual está en LEEME.md y referencias_E2.csv. Cederburg no integra las quince referencias finales. Los pendientes que siguen corresponden a la fecha original.
+
 Estado: propuesta preparada el 9 de noviembre de 2026, pendiente de aprobación del profesor. No se ha iniciado el análisis empírico.
 
 ## Pregunta

@@ -1,0 +1,7 @@
+REVISION 25-11-2026, R 4.5.1 --vanilla
+copia limpia: APROBADO; 28.63 segundos
+cambio de parametros: APROBADO; 28.67 segundos
+Source desde otra carpeta: APROBADO; 25.44 segundos
+Copia limpia: coincidencia de metricas, inferencia, pesos, retornos, sensibilidad, umbrales y calidad.
+Cambio probado: principal 126 dias, costos 0/10/30/50 pb, referencia 30 pb y bloque 10; informe y guias regenerados.
+Las modificaciones se hicieron solo en copias aisladas; la entrega mantiene 252 dias y 25 pb.

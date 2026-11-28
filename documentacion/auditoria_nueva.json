@@ -1,0 +1,15 @@
+{
+  "estado": "APROBADO",
+  "series": 36,
+  "retornos_comparados": 168336,
+  "metricas_comparadas": 648,
+  "retornos_error_max": 2.2898349882893854e-15,
+  "metricas_error_max": 1.2323475573339238e-14,
+  "costos_error_max": 6.661744723565621e-16,
+  "volumen_error_max": 5.10702591327572e-15,
+  "kkt_error_max": 6.505213034913027e-19,
+  "erc_error_max": 9.936095002327505e-11,
+  "gmv_varianza_error_max": 8.131516293641283e-20,
+  "erc_pesos_error_max": 2.7170349303773378e-11,
+  "metodo": "Python numpy desde los CSV originales; tenencias monetarias y costos por biseccion; KKT y ERC en 669 cierres; GMV por enumeracion exhaustiva y ERC por coordenadas en nueve cierres."
+}

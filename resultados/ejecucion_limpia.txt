@@ -1,0 +1,258 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Datos: 5031 dias; 10 sectores; 2006-01-03 a 2025-12-31 
+Calculando ventana 126 
+Calculando ventana 252 
+Calculando ventana 504 
+                                  prueba resultado
+                  GMV diagonal analitica  APROBADA
+                  ERC diagonal analitica  APROBADA
+                GMV solucion en frontera  APROBADA
+            Costo inicial autofinanciado  APROBADA
+                 Sin operacion sin costo  APROBADA
+              Volumen compras mas ventas  APROBADA
+                           Deriva manual  APROBADA
+                              Costo cero  APROBADA
+                   Invariancia al futuro  APROBADA
+        Permutacion de activos GMV y ERC  APROBADA
+ Restricciones, KKT y contribuciones ERC  APROBADA
+
+METRICAS PRINCIPALES (fracciones; Sharpe sin unidad)
+ ventana estrategia costo_pb    periodo     inicio        fin            CAGR
+     252         EW        0   Completo 2007-02-01 2025-12-31 0.1050205223852
+     252         EW        0 Desarrollo 2007-02-01 2015-12-31 0.0752061138278
+     252         EW        0      Final 2016-01-04 2025-12-31 0.1322909085267
+     252         EW       10   Completo 2007-02-01 2025-12-31 0.1046291596821
+     252         EW       10 Desarrollo 2007-02-01 2015-12-31 0.0748131471932
+     252         EW       10      Final 2016-01-04 2025-12-31 0.1319013046035
+     252         EW       25   Completo 2007-02-01 2025-12-31 0.1040425056744
+     252         EW       25 Desarrollo 2007-02-01 2015-12-31 0.0742241756399
+     252         EW       25      Final 2016-01-04 2025-12-31 0.1313172060363
+     252         EW       50   Completo 2007-02-01 2025-12-31 0.1030657821063
+     252         EW       50 Desarrollo 2007-02-01 2015-12-31 0.0732438258923
+     252         EW       50      Final 2016-01-04 2025-12-31 0.1303445201608
+     252        GMV        0   Completo 2007-02-01 2025-12-31 0.0903518775903
+     252        GMV        0 Desarrollo 2007-02-01 2015-12-31 0.0978837353748
+     252        GMV        0      Final 2016-01-04 2025-12-31 0.0836821293817
+     252        GMV       10   Completo 2007-02-01 2025-12-31 0.0884183174069
+     252        GMV       10 Desarrollo 2007-02-01 2015-12-31 0.0961434097927
+     252        GMV       10      Final 2016-01-04 2025-12-31 0.0815786719712
+     252        GMV       25   Completo 2007-02-01 2025-12-31 0.0855245126000
+     252        GMV       25 Desarrollo 2007-02-01 2015-12-31 0.0935380759784
+     252        GMV       25      Final 2016-01-04 2025-12-31 0.0784313568238
+     252        GMV       50   Completo 2007-02-01 2025-12-31 0.0807187338830
+     252        GMV       50 Desarrollo 2007-02-01 2015-12-31 0.0892095431188
+     252        GMV       50      Final 2016-01-04 2025-12-31 0.0732064929755
+     252        ERC        0   Completo 2007-02-01 2025-12-31 0.1012127185026
+     252        ERC        0 Desarrollo 2007-02-01 2015-12-31 0.0776227409221
+     252        ERC        0      Final 2016-01-04 2025-12-31 0.1226739159618
+     252        ERC       10   Completo 2007-02-01 2025-12-31 0.1007604730968
+     252        ERC       10 Desarrollo 2007-02-01 2015-12-31 0.0771539516033
+     252        ERC       10      Final 2016-01-04 2025-12-31 0.1222372159267
+     252        ERC       25   Completo 2007-02-01 2025-12-31 0.1000825883340
+     252        ERC       25 Desarrollo 2007-02-01 2015-12-31 0.0764513580091
+     252        ERC       25      Final 2016-01-04 2025-12-31 0.1215825517247
+     252        ERC       50   Completo 2007-02-01 2025-12-31 0.0989540649490
+     252        ERC       50 Desarrollo 2007-02-01 2015-12-31 0.0752819384020
+     252        ERC       50      Final 2016-01-04 2025-12-31 0.1204924694852
+            VOL         SHARPE          MAX_DD ROTACION_ANUAL    N
+ 0.192554991189 0.538836728953 -0.527554175027 0.354262403522 4760
+ 0.210178536448 0.417794799274 -0.527554175027 0.365599822284 2246
+ 0.175350085123 0.672912402692 -0.365286106298 0.344157110478 2514
+ 0.192553356582 0.536996937416 -0.527806100504 0.354199363117 4760
+ 0.210176408860 0.416057083575 -0.527806100504 0.365487684381 2246
+ 0.175348953998 0.670947482040 -0.365300024798 0.344137831763 2514
+ 0.192551519367 0.534236716175 -0.528183743394 0.354105559311 4760
+ 0.210174291964 0.413450329455 -0.528183743394 0.365320989732 2246
+ 0.175347385215 0.667999982555 -0.365320902549 0.344108997184 2514
+ 0.192550082551 0.529635002722 -0.528812495080 0.353950658990 4760
+ 0.210173602298 0.409105389329 -0.528812495080 0.365044793825 2246
+ 0.175345111279 0.663087151460 -0.365355698799 0.344062210311 2514
+ 0.153720014554 0.543900607563 -0.369677860233 1.774937617990 4760
+ 0.160265913594 0.620346803097 -0.369677860233 1.586418354424 2246
+ 0.147657407989 0.470586516715 -0.330345887653 1.942969022909 2514
+ 0.153720799007 0.532335158757 -0.370552573758 1.774664119670 4760
+ 0.160252029025 0.610482568655 -0.370552573758 1.586218861536 2246
+ 0.147672348814 0.457365187007 -0.330567040180 1.942629561904 2514
+ 0.153727753701 0.514974485759 -0.371862059974 1.774255401538 4760
+ 0.160235858282 0.595670384005 -0.371862059974 1.585921202517 2246
+ 0.147701628154 0.437526364251 -0.330898839096 1.942121854320 2514
+ 0.153754701798 0.486011765461 -0.374037678008 1.773601780921 4760
+ 0.160221286438 0.570945001879 -0.374037678008 1.585429309057 2246
+ 0.147768673497 0.404450202068 -0.331452024369 1.941324082698 2514
+ 0.182712554350 0.538776955768 -0.505707920089 0.410797264582 4760
+ 0.200916506666 0.438710344901 -0.505707920089 0.435169069095 2246
+ 0.164791099101 0.653167355957 -0.355101447207 0.389074134142 2514
+ 0.182711311599 0.536527568441 -0.506036167262 0.410730119809 4760
+ 0.200913525576 0.436547375977 -0.506036167262 0.435054181870 2246
+ 0.164791718585 0.650798306137 -0.355138726068 0.389049543277 2514
+ 0.182710139447 0.533152781332 -0.506528231362 0.410630634411 4760
+ 0.200910226444 0.433302409777 -0.506528231362 0.434883846256 2246
+ 0.164792823714 0.647244623330 -0.355194570738 0.389013208250 2514
+ 0.182710016291 0.527526384671 -0.507347521609 0.410465726710 4760
+ 0.200907826655 0.427892961858 -0.507347521609 0.434601193851 2246
+ 0.164795134013 0.641321548396 -0.355287449381 0.388953249019 2514
+
+SENSIBILIDAD CON FECHAS COMUNES
+ ventana estrategia costo_pb     inicio        fin            CAGR
+     126         EW       25 2008-02-01 2025-12-31 0.1106257531002
+     126        GMV       25 2008-02-01 2025-12-31 0.0833433807151
+     126        ERC       25 2008-02-01 2025-12-31 0.1055176402243
+     252         EW       25 2008-02-01 2025-12-31 0.1106257531002
+     252        GMV       25 2008-02-01 2025-12-31 0.0896476710018
+     252        ERC       25 2008-02-01 2025-12-31 0.1066081311858
+     504         EW       25 2008-02-01 2025-12-31 0.1104753068965
+     504        GMV       25 2008-02-01 2025-12-31 0.0827661787597
+     504        ERC       25 2008-02-01 2025-12-31 0.1056285797168
+            VOL         SHARPE          MAX_DD ROTACION_ANUAL    N
+ 0.194061674533 0.570740330278 -0.500249456381 0.307436355957 4508
+ 0.154741134112 0.510167488816 -0.349733366427 3.149461093819 4508
+ 0.183427898915 0.567646096749 -0.477427792332 0.501143120156 4508
+ 0.194061674533 0.570740330278 -0.500249456381 0.307436355957 4508
+ 0.154830792128 0.547516879488 -0.346595391469 1.742402626860 4508
+ 0.183924869218 0.571983960560 -0.476980321829 0.362127797458 4508
+ 0.194052749071 0.570058197373 -0.500249456381 0.361554846544 4508
+ 0.155963390193 0.504021055933 -0.350281301137 1.053542068213 4508
+ 0.184818653814 0.565316066234 -0.478050303140 0.372266716125 4508
+
+UMBRAL COSTOS, PERIODO FINAL
+ estrategia diferencia_costo0 diferencia_costo50 umbral_pb              estado
+        GMV  -0.2023258859771    -0.258636949392        NA Sin ventaja inicial
+        ERC  -0.0197450467347    -0.021765603064        NA Sin ventaja inicial
+
+INFERENCIA: intervalos 95% puntuales; p unilateral ajustado por dos comparaciones
+ estrategia diferencia_sharpe         inferior        superior p_stepdown
+        GMV  -0.2304736183034 -0.5045531964113 0.0761659756236     0.9295
+        ERC  -0.0207553592245 -0.0973675005257 0.0508887592876     0.7550
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+CIFRAS DEL INFORME (identificadores para la defensa)
+filas :  5031 conteo 
+sectores :  10 conteo 
+faltantes :  0 conteo 
+duplicados :  0 conteo 
+datos_inicio :  2006-01-01 fecha 
+datos_fin :  2025-12-31 fecha 
+periodo_final :  2016-01-01 fecha 
+costos :  0, 10, 25, 50 pb 
+ventanas :  126, 252, 504 dias 
+ventana :  252 dias 
+peso_ew :  10,00 % 
+replicas :  1999 replicas 
+bloque :  20 dias esperados 
+semilla :  443 semilla 
+inicio_126 :  2007-02-01 fecha 
+rebalanceos_126 :  227 conteo 
+inicio_252 :  2007-02-01 fecha 
+rebalanceos_252 :  227 conteo 
+inicio_504 :  2008-02-01 fecha 
+rebalanceos_504 :  215 conteo 
+final_EW_0_CAGR :  13,23 % 
+final_EW_0_VOL :  17,54 % 
+final_EW_0_SHARPE :  0,6729 sin unidad 
+final_EW_0_MAX_DD :  -36,53 % 
+final_EW_0_ROTACION_ANUAL :  34,42 % 
+final_EW_0_N :  2514 dias 
+final_GMV_0_CAGR :  8,37 % 
+final_GMV_0_VOL :  14,77 % 
+final_GMV_0_SHARPE :  0,4706 sin unidad 
+final_GMV_0_MAX_DD :  -33,03 % 
+final_GMV_0_ROTACION_ANUAL :  194,30 % 
+final_GMV_0_N :  2514 dias 
+final_ERC_0_CAGR :  12,27 % 
+final_ERC_0_VOL :  16,48 % 
+final_ERC_0_SHARPE :  0,6532 sin unidad 
+final_ERC_0_MAX_DD :  -35,51 % 
+final_ERC_0_ROTACION_ANUAL :  38,91 % 
+final_ERC_0_N :  2514 dias 
+final_EW_10_CAGR :  13,19 % 
+final_EW_10_VOL :  17,53 % 
+final_EW_10_SHARPE :  0,6709 sin unidad 
+final_EW_10_MAX_DD :  -36,53 % 
+final_EW_10_ROTACION_ANUAL :  34,41 % 
+final_EW_10_N :  2514 dias 
+final_GMV_10_CAGR :  8,16 % 
+final_GMV_10_VOL :  14,77 % 
+final_GMV_10_SHARPE :  0,4574 sin unidad 
+final_GMV_10_MAX_DD :  -33,06 % 
+final_GMV_10_ROTACION_ANUAL :  194,26 % 
+final_GMV_10_N :  2514 dias 
+final_ERC_10_CAGR :  12,22 % 
+final_ERC_10_VOL :  16,48 % 
+final_ERC_10_SHARPE :  0,6508 sin unidad 
+final_ERC_10_MAX_DD :  -35,51 % 
+final_ERC_10_ROTACION_ANUAL :  38,90 % 
+final_ERC_10_N :  2514 dias 
+final_EW_25_CAGR :  13,13 % 
+final_EW_25_VOL :  17,53 % 
+final_EW_25_SHARPE :  0,6680 sin unidad 
+final_EW_25_MAX_DD :  -36,53 % 
+final_EW_25_ROTACION_ANUAL :  34,41 % 
+final_EW_25_N :  2514 dias 
+final_GMV_25_CAGR :  7,84 % 
+final_GMV_25_VOL :  14,77 % 
+final_GMV_25_SHARPE :  0,4375 sin unidad 
+final_GMV_25_MAX_DD :  -33,09 % 
+final_GMV_25_ROTACION_ANUAL :  194,21 % 
+final_GMV_25_N :  2514 dias 
+final_ERC_25_CAGR :  12,16 % 
+final_ERC_25_VOL :  16,48 % 
+final_ERC_25_SHARPE :  0,6472 sin unidad 
+final_ERC_25_MAX_DD :  -35,52 % 
+final_ERC_25_ROTACION_ANUAL :  38,90 % 
+final_ERC_25_N :  2514 dias 
+final_EW_50_CAGR :  13,03 % 
+final_EW_50_VOL :  17,53 % 
+final_EW_50_SHARPE :  0,6631 sin unidad 
+final_EW_50_MAX_DD :  -36,54 % 
+final_EW_50_ROTACION_ANUAL :  34,41 % 
+final_EW_50_N :  2514 dias 
+final_GMV_50_CAGR :  7,32 % 
+final_GMV_50_VOL :  14,78 % 
+final_GMV_50_SHARPE :  0,4045 sin unidad 
+final_GMV_50_MAX_DD :  -33,15 % 
+final_GMV_50_ROTACION_ANUAL :  194,13 % 
+final_GMV_50_N :  2514 dias 
+final_ERC_50_CAGR :  12,05 % 
+final_ERC_50_VOL :  16,48 % 
+final_ERC_50_SHARPE :  0,6413 sin unidad 
+final_ERC_50_MAX_DD :  -35,53 % 
+final_ERC_50_ROTACION_ANUAL :  38,90 % 
+final_ERC_50_N :  2514 dias 
+Completo_EW :  0,5342 sin unidad 
+Completo_GMV :  0,5150 sin unidad 
+Completo_ERC :  0,5332 sin unidad 
+Desarrollo_EW :  0,4135 sin unidad 
+Desarrollo_GMV :  0,5957 sin unidad 
+Desarrollo_ERC :  0,4333 sin unidad 
+sens_126_EW :  0,5707 sin unidad 
+sens_126_GMV :  0,5102 sin unidad 
+sens_126_ERC :  0,5676 sin unidad 
+sens_252_EW :  0,5707 sin unidad 
+sens_252_GMV :  0,5475 sin unidad 
+sens_252_ERC :  0,5720 sin unidad 
+sens_504_EW :  0,5701 sin unidad 
+sens_504_GMV :  0,5040 sin unidad 
+sens_504_ERC :  0,5653 sin unidad 
+inicio_comun :  2008-02-01 fecha 
+inf_GMV_diferencia_sharpe :  -0,2305 sin unidad 
+inf_GMV_inferior :  -0,5046 sin unidad 
+inf_GMV_superior :  0,0762 sin unidad 
+inf_GMV_p_stepdown :  0,9295 sin unidad 
+inf_ERC_diferencia_sharpe :  -0,0208 sin unidad 
+inf_ERC_inferior :  -0,0974 sin unidad 
+inf_ERC_superior :  0,0509 sin unidad 
+inf_ERC_p_stepdown :  0,7550 sin unidad 
+umbral_GMV :  Sin ventaja inicial texto 
+umbral_ERC :  Sin ventaja inicial texto 
+Informe (8 paginas), guia y trazabilidad PDF regenerados desde los resultados.
+
+Ejecucion completa. Segundos: 25.88 
